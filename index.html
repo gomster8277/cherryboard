@@ -611,6 +611,35 @@
   .tag-star-1 { background: #1f2937; color: #9ca3af; border-color: #374151; }
 }
 
+
+.sort-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.sort-lbl {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 2px;
+}
+.sort-btn {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sort-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--card);
+}
+
 </style>
 </head>
 <body>
@@ -639,6 +668,12 @@
       <button class="tab" onclick="setFilter('todo', this)">미완료만</button>
     </nav>
     <button class="expand-all" id="expandBtn" onclick="toggleAll()">모두 접기</button>
+  </div>
+
+  <div class="sort-bar" aria-label="정렬">
+    <span class="sort-lbl">정렬</span>
+    <button type="button" class="sort-btn active" onclick="setSort('priority', this)">⭐ 우선순위순</button>
+    <button type="button" class="sort-btn" onclick="setSort('dday', this)">⏰ D-day순</button>
   </div>
 
   <div class="dup-bar" id="dupBar" hidden>
@@ -3021,6 +3056,7 @@
 
 <script>
 let currentFilter = "all";
+let currentSort = "priority";
 
 function cards() {
   return Array.from(document.querySelectorAll(".ev-card"));
@@ -3039,8 +3075,14 @@ function initCardOrder() {
   cardOrder = cards().sort((a, b) => {
     const pa = Number(a.dataset.priority || 0);
     const pb = Number(b.dataset.priority || 0);
+    const da = a.dataset.deadline || "";
+    const db = b.dataset.deadline || "";
+    if (currentSort === "dday") {
+      if (da !== db) return da.localeCompare(db);
+      return pb - pa;
+    }
     if (pb !== pa) return pb - pa;
-    return (a.dataset.deadline || "").localeCompare(b.dataset.deadline || "");
+    return da.localeCompare(db);
   });
   cardOrder.forEach(c => { if (isDone(c)) c.classList.remove("open"); });
 }
@@ -3157,6 +3199,14 @@ function setFilter(filter, btn) {
   currentFilter = filter;
   document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
   btn.classList.add("active");
+  syncUI();
+}
+
+function setSort(mode, btn) {
+  currentSort = mode;
+  document.querySelectorAll(".sort-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  initCardOrder();
   syncUI();
 }
 
