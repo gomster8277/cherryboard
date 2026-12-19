@@ -662,9 +662,24 @@
 .attach-badge.have { background: var(--ok-soft); color: var(--ok); }
 .attach-badge.need { background: var(--amber-soft); color: var(--amber); }
 .attach-desc { font-size: 11.5px; color: var(--muted); }
+.attach-box.cap-ref { border-color: #bfdbfe; background: var(--blue-soft); }
+.attach-badge.ref { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfdbfe; }
+.attach-items { display: flex; flex-direction: column; gap: 7px; margin: 6px 0; }
+.attach-item { display: flex; gap: 8px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
+.attach-thumb { display: block; width: 92px; min-width: 92px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.attach-thumb img { display: block; width: 100%; height: auto; }
+.attach-meta { flex: 1; min-width: 0; }
+.attach-name { font-size: 11px; color: var(--muted); word-break: break-all; margin-bottom: 3px; line-height: 1.35; }
+.attach-btns { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
+.attach-btn { display: inline-flex; align-items: center; gap: 3px; font-size: 11.5px; font-weight: 800; text-decoration: none; padding: 5px 9px; border-radius: 8px; background: var(--blue); color: #fff; }
+.attach-btn.ghost { background: var(--card); color: var(--blue); border: 1px solid #bfdbfe; }
+.attach-sub { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
 @media (prefers-color-scheme: dark) {
   .tag.tag-capture { background: #102a20; color: #6ee7b7; border-color: #17483a; }
   .attach-box.cap-have { border-color: #17483a; background: #102a20; }
+  .attach-box.cap-ref { border-color: #1e3a5f; background: #0f1e2e; }
+  .attach-badge.ref { background: #1e3a5f; color: #93c5fd; border-color: #1e3a5f; }
+  .attach-btn.ghost { border-color: #1e3a5f; }
 }
 
 </style>
@@ -711,7 +726,7 @@
 
   <main class="list" id="board">
     <!-- ===== 2026-12-19 양산시 양산도시철도 개통일 퀴즈 ===== -->
-    <article class="ev-card" data-id="yangsan_lrt" data-deadline="2026-12-23" data-key="done_yangsan_lrt" data-group="later" data-priority="2" data-capture="이벤응모_양산시_인스타팔로잉.png" data-capture-status="need">
+    <article class="ev-card" data-id="yangsan_lrt" data-deadline="2026-12-23" data-key="done_yangsan_lrt" data-group="later" data-priority="2" data-capture="이벤응모_양산시_인스타팔로잉.png" data-capture-status="ref" data-capture-ref="1EFf_jqEt4cz6gDEnrWclOaJk0uZF5AcU 1f3q8pZIelJJmlIwX00-wkLyQ61du6Tvf">
       <div class="ev-summary" onclick="toggleCard('yangsan_lrt')">
         <div class="ev-side">
           <div class="dday-col dday-later"><div class="d-num">D-4</div><div class="d-date">12/23</div></div>
@@ -745,10 +760,29 @@
           <a class="btn-sub" href="https://www.instagram.com/p/DhFHhHlRyYO/">인스타(@yangsancity)</a>
         </div>
         <p class="login-note">🔐 @yangsancity 팔로우 캡처 필수 · 12/28 당첨자 개별 문자 발표</p>
-        <div class="attach-box cap-need">
-          <div class="attach-title">📎 첨부 캡처 (아직 없음 · 직접 캡처 필요)</div>
-          <div class="attach-file"><code>이벤응모_양산시_인스타팔로잉.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-desc">인스타 <b>@yangsancity</b> 팔로우 후 ‘팔로잉’ 표시가 보이는 화면 캡처 1장 → 네이버폼에 첨부 (아직 파일 없음 · 직접 캡처 필요)</div>
+        <div class="attach-box cap-ref">
+          <div class="attach-title">📎 첨부 캡처 — 참고용 공식 화면 2장 (로그아웃 상태) · 본인 인증샷은 직접 캡처 필요</div>
+          <div class="attach-items">
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1EFf_jqEt4cz6gDEnrWclOaJk0uZF5AcU/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1EFf_jqEt4cz6gDEnrWclOaJk0uZF5AcU&sz=w600" alt="양산시 인스타그램 이벤트 게시물" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_양산시_인스타그램_이벤트게시물.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1EFf_jqEt4cz6gDEnrWclOaJk0uZF5AcU/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1EFf_jqEt4cz6gDEnrWclOaJk0uZF5AcU" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1f3q8pZIelJJmlIwX00-wkLyQ61du6Tvf/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1f3q8pZIelJJmlIwX00-wkLyQ61du6Tvf&sz=w600" alt="양산시 공식 인스타그램 채널" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_양산시_인스타그램_채널화면.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1f3q8pZIelJJmlIwX00-wkLyQ61du6Tvf/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1f3q8pZIelJJmlIwX00-wkLyQ61du6Tvf" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="attach-desc">인스타 <b>@yangsancity</b> 공식 계정의 이벤트 게시물·채널 화면(로그인 없이 본 화면). 위 이미지는 <b>참고용</b>이라 인증샷으로 쓸 수 없어요.</div>
+          <div class="attach-sub">
+            <div class="attach-file"><code>본인 인증샷 → 이벤응모_양산시_인스타팔로잉.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-desc">폰 인스타 앱에서 <b>본인 계정 로그인 → @yangsancity 팔로우</b> 후 버튼이 <b>‘팔로잉’</b>으로 바뀐 화면을 캡처해 네이버폼에 첨부하세요.</div>
+          </div>
         </div>
       </div>
     </article>
@@ -796,9 +830,17 @@
           </div>
         </div>
         <div class="attach-box cap-have">
-          <div class="attach-title">📎 첨부 캡처 (증빙 사진)</div>
-          <div class="attach-file"><code>이벤응모_소상공인시장진흥공단_유튜브구독.png</code><span class="attach-badge have">✅ 첨부됨</span></div>
-          <div class="attach-desc">유튜브 <b>@semas2014</b> 구독중 + 닉네임(@chasys8277) 화면 캡처 1장 — 카드 안 증빙 사진 그대로 저장해 폼에 첨부 · Drive ‘이벤응모캡쳐 - 피클’ 폴더 저장 완료</div>
+          <div class="attach-title">📎 첨부 캡처 (증빙 사진 · 그대로 저장해 폼에 첨부)</div>
+          <div class="attach-items">
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1G5cxGgFqHKkmQf391TemNPDjyxe-bix5/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1G5cxGgFqHKkmQf391TemNPDjyxe-bix5&sz=w600" alt="소상공인시장진흥공단 유튜브 구독 증빙" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_소상공인시장진흥공단_유튜브구독.png <span class="attach-badge have">✅ 첨부됨</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1G5cxGgFqHKkmQf391TemNPDjyxe-bix5/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1G5cxGgFqHKkmQf391TemNPDjyxe-bix5" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="attach-desc">유튜브 <b>@semas2014</b> 구독중 + 닉네임(@chasys8277) 화면 캡처 1장 — Drive ‘이벤응모캡쳐 - 피클’ 폴더에 저장됨 · 아래 카드 안 증빙 사진도 그대로 저장해 폼에 첨부하면 돼요.</div>
         </div>
         <div class="sns-need"><span class="sns-badge sns-yt">유튜브</span><span>@chasys8277로 구독 완료 (12/18) · 발표 전까지 구독 유지</span></div>
       </div>
@@ -2932,7 +2974,7 @@
     </article>
 
     <!-- 2026-12-19 2026 한국의료기기안전정보원 SNS 만족도 조사 (인스타 팔로우 캡처 첨부) -->
-    <article class="ev-card" data-id="nids_sns" data-deadline="2026-12-20" data-key="done_nids_sns" data-group="later" data-priority="3" data-capture="이벤응모_한국의료기기안전정보원_인스타그램_팔로잉.png" data-capture-status="need">
+    <article class="ev-card" data-id="nids_sns" data-deadline="2026-12-20" data-key="done_nids_sns" data-group="later" data-priority="3" data-capture="이벤응모_한국의료기기안전정보원_인스타그램_팔로잉.png" data-capture-status="ref" data-capture-ref="1_Tl6XF8d2t1jIawIjCgRmekCaCScHqPc">
       <div class="ev-summary" onclick="toggleCard('nids_sns')">
         <div class="ev-side">
           <div class="dday-col dday-soon"><div class="d-num">D-1</div><div class="d-date">12/20</div></div>
@@ -2963,10 +3005,22 @@
         </div>
         <p class="login-note">🔐 인스타그램 로그인 필요 · 동일 휴대전화번호·인스타그램 아이디로 중복 참여하면 1회만 인정</p>
         <p class="login-note">📅 조사 기간 2026.12.14(월)~12.20(일) · 주관 한국의료기기안전정보원 / 조사 ㈜한국정책리서치</p>
-        <div class="attach-box cap-need">
-          <div class="attach-title">📎 첨부 캡처 (아직 없음 · 직접 캡처 필요)</div>
-          <div class="attach-file"><code>이벤응모_한국의료기기안전정보원_인스타그램_팔로잉.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-desc">인스타 <b>@nids_korea</b> 팔로우 후 ‘팔로잉’ 표시가 보이는 화면 캡처 1장 → 설문 마지막 단계에 첨부 (아직 파일 없음 · 직접 캡처 필요)</div>
+        <div class="attach-box cap-ref">
+          <div class="attach-title">📎 첨부 캡처 — 참고용 공식 채널 화면 1장 (로그아웃 상태) · 본인 인증샷은 직접 캡처 필요</div>
+          <div class="attach-items">
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1_Tl6XF8d2t1jIawIjCgRmekCaCScHqPc/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1_Tl6XF8d2t1jIawIjCgRmekCaCScHqPc&sz=w600" alt="한국의료기기안전정보원 인스타그램 채널" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_한국의료기기안전정보원_인스타그램_채널화면.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1_Tl6XF8d2t1jIawIjCgRmekCaCScHqPc/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1_Tl6XF8d2t1jIawIjCgRmekCaCScHqPc" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="attach-desc">인스타 <b>@nids_korea</b> 공식 프로필(팔로워 3,859 · 게시물 188, ‘SNS 만족도 조사’ 게시물 포함) 화면(로그인 없이 본 화면 · 아직 팔로우하지 않은 상태). 위 이미지는 <b>참고용</b>이라 인증샷으로 쓸 수 없어요.</div>
+          <div class="attach-sub">
+            <div class="attach-file"><code>본인 인증샷 → 이벤응모_한국의료기기안전정보원_인스타그램_팔로잉.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-desc">폰 인스타 앱에서 <b>본인 계정 로그인 → @nids_korea 팔로우</b> 후 버튼이 <b>‘팔로잉’</b>으로 바뀐 화면을 캡처해 설문 마지막 단계에 첨부하세요.</div>
+          </div>
         </div>
         <div class="sns-need"><span class="sns-badge sns-insta">인스타그램</span><span>팔로우 + '팔로잉' 캡처 필수 · 설문 약 5분 · 발표 12/23 인스타 공지</span></div>
       </div>
@@ -2977,7 +3031,7 @@
     <!-- 2026-12-19 2026 신용보증재단중앙회 SNS 만족도조사 이벤트 (유튜브·인스타 팔로우 캡처 첨부) -->
 
     <!-- 2026-12-19 2026년 경기도시장상권진흥원 SNS 만족도 조사 이벤트 (페북·유튜브 팔로우 캡처) -->
-    <article class="ev-card" data-id="gmr_sns" data-deadline="2026-12-22" data-key="done_gmr_sns" data-group="later" data-priority="2" data-capture="이벤응모_경기도시장상권진흥원_페북팔로우.png | 이벤응모_경기도시장상권진흥원_유튜브구독.png" data-capture-status="need">
+    <article class="ev-card" data-id="gmr_sns" data-deadline="2026-12-22" data-key="done_gmr_sns" data-group="later" data-priority="2" data-capture="이벤응모_경기도시장상권진흥원_페북팔로우.png | 이벤응모_경기도시장상권진흥원_유튜브구독.png" data-capture-status="ref" data-capture-ref="1CXpCCpXAz2qiCbZIKO3jpL6c_XoY1oJG 1sy6q7zfTmCzm9dasIDf5et0pNQ476jiq">
       <div class="ev-summary" onclick="toggleCard('gmr_sns')">
         <div class="ev-side">
           <div class="dday-col dday-soon"><div class="d-num">D-3</div><div class="d-date">12/22</div></div>
@@ -3005,14 +3059,34 @@
         <div class="link-row">
           <a class="btn-primary" href="https://www.instagram.com/gmra.official2019/">@gmra.official2019 인스타그램 ↗</a>
           <a class="btn-sub" href="https://www.youtube.com/@gmra_official">경기도시장상권진흥원 유튜브</a>
+          <a class="btn-sub" href="https://www.facebook.com/gmra.official2019/">경기도시장상권진흥원 페이스북</a>
         </div>
         <p class="login-note">🔐 페이스북·유튜브 로그인 필요 · 설문 링크는 인스타그램 프로필의 링크에서 확인</p>
         <p class="login-note">📅 기간 2026.12.15~12.22 · 발표 12/24</p>
-        <div class="attach-box cap-need">
-          <div class="attach-title">📎 첨부 캡처 (아직 없음 · 직접 캡처 필요)</div>
-          <div class="attach-file"><code>이벤응모_경기도시장상권진흥원_페북팔로우.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-file"><code>이벤응모_경기도시장상권진흥원_유튜브구독.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-desc">경기도시장상권진흥원 <b>페이스북·유튜브</b> 두 채널 팔로우·구독 화면 캡처 각 1장(총 2장) → 네이버폼 인증샷 첨부 (아직 파일 없음 · 직접 캡처 필요)</div>
+        <div class="attach-box cap-ref">
+          <div class="attach-title">📎 첨부 캡처 — 참고용 공식 채널 화면 2장 (로그아웃 상태) · 본인 인증샷은 직접 캡처 필요</div>
+          <div class="attach-items">
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1CXpCCpXAz2qiCbZIKO3jpL6c_XoY1oJG/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1CXpCCpXAz2qiCbZIKO3jpL6c_XoY1oJG&sz=w600" alt="경기도시장상권진흥원 페이스북 페이지" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_경기도시장상권진흥원_페이스북채널.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1CXpCCpXAz2qiCbZIKO3jpL6c_XoY1oJG/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1CXpCCpXAz2qiCbZIKO3jpL6c_XoY1oJG" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1sy6q7zfTmCzm9dasIDf5et0pNQ476jiq/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1sy6q7zfTmCzm9dasIDf5et0pNQ476jiq&sz=w600" alt="경기도시장상권진흥원 유튜브 채널" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_경기도시장상권진흥원_유튜브채널.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1sy6q7zfTmCzm9dasIDf5et0pNQ476jiq/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1sy6q7zfTmCzm9dasIDf5et0pNQ476jiq" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="attach-desc">경기도시장상권진흥원 공식 <b>페이스북</b>(facebook.com/gmra.official2019)·<b>유튜브</b>(@gmra_official) 채널 화면(로그인 없이 본 화면 · ‘팔로우/구독’ 버튼이 눌리지 않은 상태). 위 이미지는 <b>참고용</b>이라 인증샷으로 쓸 수 없어요.</div>
+          <div class="attach-sub">
+            <div class="attach-file"><code>본인 인증샷 → 이벤응모_경기도시장상권진흥원_페북팔로우.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-file"><code>본인 인증샷 → 이벤응모_경기도시장상권진흥원_유튜브구독.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-desc">본인 계정으로 로그인 → <b>페이스북 ‘팔로우’·유튜브 ‘구독’ 버튼이 눌린 상태</b> 화면을 각각 캡처해 네이버폼 인증샷(2장)으로 첨부하세요.</div>
+          </div>
         </div>
         <div class="sns-need"><span class="sns-badge sns-multi">페북+유튜브</span><span>두 채널 팔로우·구독 캡처 + 설문 + 인증샷 제출</span></div>
       </div>
@@ -3107,7 +3181,7 @@
     </article>
 
     <!-- 2026-12-19 농수산물 온라인도매시장 유튜브 이벤트 (구독·시청·좋아요·댓글 + 인증샷 3종) -->
-    <article class="ev-card" data-id="at_market_yt" data-deadline="2026-12-23" data-key="done_at_market_yt" data-group="later" data-priority="2" data-capture="이벤응모_농수산물온라인도매시장_유튜브구독.png | 이벤응모_농수산물온라인도매시장_좋아요.png | 이벤응모_농수산물온라인도매시장_댓글.png" data-capture-status="need">
+    <article class="ev-card" data-id="at_market_yt" data-deadline="2026-12-23" data-key="done_at_market_yt" data-group="later" data-priority="2" data-capture="이벤응모_농수산물온라인도매시장_유튜브구독.png | 이벤응모_농수산물온라인도매시장_좋아요.png | 이벤응모_농수산물온라인도매시장_댓글.png" data-capture-status="ref" data-capture-ref="1Z6ZAlTpE_BO7lBDlD4w9LpdHUjrD8HD7 1tRIhS23Yu96Pjsqn5sf7QAjmGoCaLU3f">
       <div class="ev-summary" onclick="toggleCard('at_market_yt')">
         <div class="ev-side">
           <div class="dday-col dday-soon"><div class="d-num">D-4</div><div class="d-date">12/23</div></div>
@@ -3134,15 +3208,35 @@
         </ol>
         <div class="link-row">
           <a class="btn-primary" href="https://www.youtube.com/@%EC%98%A8%EB%9D%BC%EC%9D%B8%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5-kafb2b">온라인도매시장 유튜브 채널 ↗</a>
+          <a class="btn-sub" href="https://m.youtube.com/watch?v=jVDoMQSl8ak">이벤트 영상 ‘거래중개인의 하루’</a>
         </div>
         <p class="login-note">🔐 유튜브 로그인 필요 · 모아폼 링크는 유튜브 영상 설명란·고정댓글에서 확인</p>
         <p class="login-note">📅 기간 2026.12.17~12.23 · 발표 12/30</p>
-        <div class="attach-box cap-need">
-          <div class="attach-title">📎 첨부 캡처 (아직 없음 · 직접 캡처 필요)</div>
-          <div class="attach-file"><code>이벤응모_농수산물온라인도매시장_유튜브구독.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-file"><code>이벤응모_농수산물온라인도매시장_좋아요.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-file"><code>이벤응모_농수산물온라인도매시장_댓글.png</code><span class="attach-badge need">📸 캡처 필요</span></div>
-          <div class="attach-desc">유튜브 <b>구독·좋아요·댓글</b> 화면 인증샷 3종 → 모아폼에 첨부 (아직 파일 없음 · 직접 캡처 필요)</div>
+        <div class="attach-box cap-ref">
+          <div class="attach-title">📎 첨부 캡처 — 참고용 공식 화면 2장 (로그아웃 상태) · 본인 인증샷 3종은 직접 캡처 필요</div>
+          <div class="attach-items">
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1Z6ZAlTpE_BO7lBDlD4w9LpdHUjrD8HD7/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1Z6ZAlTpE_BO7lBDlD4w9LpdHUjrD8HD7&sz=w600" alt="농수산물 온라인도매시장 유튜브 채널" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_농수산물온라인도매시장_유튜브채널.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1Z6ZAlTpE_BO7lBDlD4w9LpdHUjrD8HD7/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1Z6ZAlTpE_BO7lBDlD4w9LpdHUjrD8HD7" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+            <div class="attach-item">
+              <a class="attach-thumb" href="https://drive.google.com/file/d/1tRIhS23Yu96Pjsqn5sf7QAjmGoCaLU3f/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1tRIhS23Yu96Pjsqn5sf7QAjmGoCaLU3f&sz=w600" alt="농수산물 온라인도매시장 이벤트 영상 페이지" loading="lazy"></a>
+              <div class="attach-meta">
+                <div class="attach-name">이벤응모_농수산물온라인도매시장_이벤트영상.png <span class="attach-badge ref">📌 참고용</span></div>
+                <div class="attach-btns"><a class="attach-btn" href="https://drive.google.com/file/d/1tRIhS23Yu96Pjsqn5sf7QAjmGoCaLU3f/view" target="_blank" rel="noopener">Drive로 열기 ↗</a><a class="attach-btn ghost" href="https://drive.google.com/uc?export=download&id=1tRIhS23Yu96Pjsqn5sf7QAjmGoCaLU3f" target="_blank" rel="noopener">⬇ 다운로드</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="attach-desc">유튜브 <b>@온라인도매시장-kafb2b</b> 채널(‘구독’ 버튼)과 이벤트 영상 <b>‘거래중개인의 하루’</b> 화면(좋아요·댓글 입력칸 위치). 로그인 없이 본 화면이라 구독·좋아요·댓글이 눌리지 않은 상태이며, 위 이미지는 <b>참고용</b>이라 인증샷으로 쓸 수 없어요.</div>
+          <div class="attach-sub">
+            <div class="attach-file"><code>본인 인증샷 3종 → 이벤응모_농수산물온라인도매시장_유튜브구독.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-file"><code>이벤응모_농수산물온라인도매시장_좋아요.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-file"><code>이벤응모_농수산물온라인도매시장_댓글.png</code><span class="attach-badge need">📸 직접 캡처 필요</span></div>
+            <div class="attach-desc">본인 계정으로 로그인 → ① 채널 <b>구독</b> 눌린 화면 ② 영상 <b>좋아요</b> 눌린 화면 ③ 영상 시간·시청소감 <b>본인 댓글</b> 화면을 각각 캡처해 모아폼에 첨부하세요.</div>
+          </div>
         </div>
         <div class="sns-need"><span class="sns-badge sns-yt">유튜브</span><span>구독 + 시청·좋아요 + 댓글 + 인증샷 3종 제출</span></div>
       </div>
