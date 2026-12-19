@@ -3095,7 +3095,7 @@ function placeDoneCards() {
   cardOrder = cardOrder.filter(c => document.contains(c));
   cardOrder.forEach(card => {
     const target = isDone(card) ? done : todo;
-    if (card.parentElement !== target) target.appendChild(card);
+    target.appendChild(card);
   });
 }
 
